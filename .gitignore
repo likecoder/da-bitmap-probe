@@ -39,3 +39,115 @@
 
 # debug information files
 *.dwo
+
+# Build directory
+build/
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Object files
+*.o
+*.obj
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+
+# Test files
+test.bmp
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+
+# Documentation
+*.pdf
+*.docx
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# Visual Studio files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+*.tlog
+*.log
+*.cache
+*.ilk
+*.pdb
+*.idb
+*.ipch
+*.lastbuildstate
+*.unsuccessfulbuild
+
+# Xcode files
+*.xcodeproj
+*.xcworkspace
+*.xcscheme
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.moved-aside
+*.xcuserstate
+
+# Android Studio files
+*.iml
+.gradle/
+local.properties
+
+# Qt Creator files
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.qmlproject.user
+*.qmlproject.user.*
+
+# Eclipse files
+.project
+.classpath
+.settings/
+.metadata/
+
+# NetBeans files
+.nb-gradle
+
+# Code::Blocks files
+*.cbp
+*.layout
+*.depend
+
+# CLion files
+*.cmake
+*.cmake-build-debug
+*.cmake-build-release
